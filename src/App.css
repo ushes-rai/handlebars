@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  padding: 20px;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid black;
+  padding: 24px;
+  width: 320px;
+}
+
+.discount {
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.card h2 {
+  margin: 14px 0 10px 0;
+  font-size: 20px;
+}
+
+.price {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.tags {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background-color: white;
+  padding: 5px 10px;
+  font-size: 13px;
+}
+
+
+.loading {
+  font-size: 16px;
+  color: gray;
+}
