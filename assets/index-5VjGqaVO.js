@@ -33,8 +33,9 @@ Expecting `+S.join(`, `)+`, got '`+(this.terminals_[p]||p)+`'`:`Parse error on l
     <div class="tags">
       <span class="title">Tags:</span>
       {{#each tags}}
-        <span class="tag {{#if @first}}{{/if}}">{{this}}</span>
+        <span class="tag {{#if @first}}first-tag{{/if}}">{{this}}</span>
       {{/each}}
+    </div>
     </div>
   </div>
 `);function Re(){let[e,t]=(0,Me.useState)(null),[n,r]=(0,Me.useState)(!0);if((0,Me.useEffect)(()=>{fetch(`https://dummyjson.com/products/1`).then(e=>e.json()).then(e=>{let n={title:e.title,price:e.price,discountPercentage:e.discountPercentage,tags:e.tags};t(n),r(!1)}).catch(e=>{console.log(`Error fetching product:`,e),r(!1)})},[]),n)return(0,Ie.jsx)(`p`,{className:`loading`,children:`Loading product...`});if(!e)return(0,Ie.jsx)(`p`,{className:`loading`,children:`Failed to load product.`});let i=Le(e);return(0,Ie.jsx)(`div`,{className:`container`,children:(0,Ie.jsx)(`div`,{dangerouslySetInnerHTML:{__html:i}})})}Ne.createRoot(document.getElementById(`root`)).render((0,Ie.jsx)(Re,{}));
